@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="robots" content="noindex">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#1B2A41">
+    <link rel="icon" href="icon-192.png">
+    <link rel="stylesheet" href="styles.css">
+    <title>Change Companion · ElderEase</title>
+</head>
+<body data-page-role="adult">
+
+    <header class="main-header">
+        <div class="container header-flex">
+            <div>
+                <a class="brand" href="adult.html">ElderEase</a>
+                <p class="subtitle"><span data-i18n="welcome">Welcome back,</span> <strong id="display-profile-name"></strong></p>
+            </div>
+            <div class="header-controls">
+                <span id="lang-slot"></span>
+                <button type="button" id="elder-mode-btn" class="header-btn" aria-pressed="false">Larger text</button>
+                <a href="index.html" class="logout-link" data-action="logout" data-i18n="logout">Log out</a>
+            </div>
+        </div>
+        <div class="container"><nav id="app-nav"></nav></div>
+    </header>
+
+    <main class="container page-main">
+<section class="page-intro"><h1 data-en="Change Companion" data-hi="परिवर्तन संगिनी">Change Companion</h1><p class="form-intro" data-en="Track perimenopause and menopause symptoms and health screenings. Saved only in this browser." data-hi="पेरिमेनोपॉज़ और मेनोपॉज़ के लक्षण और स्वास्थ्य जाँचें दर्ज करें। केवल इसी ब्राउज़र में सहेजा जाता है।">Track perimenopause and menopause symptoms and health screenings. Saved only in this browser.</p></section>
+<div class="split-7-5 wm-block"><section class="form-section"><h2 data-en="Today&#x27;s symptoms" data-hi="आज के लक्षण">Today's symptoms</h2><p class="mini-h" data-en="Hot flashes today" data-hi="आज हॉट फ्लैश">Hot flashes today</p><div class="btn-row form-group"><button type="button" class="btn btn-secondary" id="cc-minus" aria-label="One less">−</button><strong id="cc-count" class="wm-big" aria-live="polite">0</strong><button type="button" class="btn btn-secondary" id="cc-plus" aria-label="One more">+</button></div><div class="form-group"><label for="cc-sweats" data-en="Night sweats or broken sleep" data-hi="रात में पसीना या टूटी नींद">Night sweats or broken sleep</label><select id="cc-sweats"><option value="none" data-en="None" data-hi="कोई नहीं">None</option><option value="mild" data-en="Mild (woke up once)" data-hi="हल्का (एक बार नींद खुली)">Mild (woke up once)</option><option value="severe" data-en="Severe (drenched, sleep ruined)" data-hi="तेज़ (पसीने से तर, नींद खराब)">Severe (drenched, sleep ruined)</option></select></div><div class="form-group"><label for="cc-fog" data-en="Brain fog or memory slips" data-hi="ब्रेन फॉग या भूलना">Brain fog or memory slips</label><select id="cc-fog"><option value="low" data-en="Low or normal" data-hi="कम या सामान्य">Low or normal</option><option value="moderate" data-en="Moderate (forgetting words or keys)" data-hi="मध्यम (शब्द या चाबियाँ भूलना)">Moderate (forgetting words or keys)</option><option value="high" data-en="High (hard to focus)" data-hi="अधिक (ध्यान लगाना कठिन)">High (hard to focus)</option></select></div><div class="form-group"><label for="cc-cycle" data-en="Periods" data-hi="पीरियड">Periods</label><select id="cc-cycle"><option value="regular" data-en="Regular cycle" data-hi="नियमित">Regular cycle</option><option value="skipped" data-en="Skipped 1 to 2 periods" data-hi="1 से 2 पीरियड छूटे">Skipped 1 to 2 periods</option><option value="no-period" data-en="No period for 6 months or more" data-hi="6 महीने या अधिक से नहीं">No period for 6 months or more</option><option value="menopause" data-en="No period for 12 months or more" data-hi="12 महीने या अधिक से नहीं">No period for 12 months or more</option></select></div><button type="button" class="btn btn-primary btn-block" id="cc-save" data-en="Save today&#x27;s log" data-hi="आज का लॉग सहेजें">Save today's log</button></section><div class="col-stack"><section class="form-section"><h2 data-en="What your log suggests" data-hi="आपका लॉग क्या बताता है">What your log suggests</h2><div id="cc-insight" aria-live="polite"></div></section><section class="form-section"><h2 data-en="Health screenings" data-hi="स्वास्थ्य जाँचें">Health screenings</h2><p id="cc-progress"></p><div class="form-group checkbox-group wm-screen"><input type="checkbox" id="sc-mammogram"><label for="sc-mammogram"><strong data-en="Mammogram (breast screening)" data-hi="मैमोग्राम (स्तन जाँच)">Mammogram (breast screening)</strong><br><span data-en="Every 1 to 2 years, ages 40 to 74." data-hi="40 से 74 वर्ष में हर 1 से 2 साल।">Every 1 to 2 years, ages 40 to 74.</span></label></div><div class="form-group checkbox-group wm-screen"><input type="checkbox" id="sc-pap"><label for="sc-pap"><strong data-en="Pap smear or HPV test" data-hi="पैप स्मियर या HPV जाँच">Pap smear or HPV test</strong><br><span data-en="Every 3 to 5 years, up to age 65." data-hi="65 वर्ष तक हर 3 से 5 साल।">Every 3 to 5 years, up to age 65.</span></label></div><div class="form-group checkbox-group wm-screen"><input type="checkbox" id="sc-dexa"><label for="sc-dexa"><strong data-en="Bone density (DEXA) scan" data-hi="हड्डी घनत्व (DEXA) स्कैन">Bone density (DEXA) scan</strong><br><span data-en="Baseline at menopause or age 50 and over." data-hi="मेनोपॉज़ या 50+ उम्र पर पहली जाँच।">Baseline at menopause or age 50 and over.</span></label></div></section></div></div>
+<section class="form-section wm-block"><h2 data-en="Recent logs" data-hi="हाल के लॉग">Recent logs</h2><div id="cc-history" class="wm-scroll"></div></section>
+    </main>
+
+    <script src="auth.js"></script>
+    <script src="i18n.js"></script>
+    <script src="app.js"></script>
+    <script src="features.js"></script>
+    <script src="womens-common.js"></script>
+    <script src="change.js"></script>
+</body>
+</html>
